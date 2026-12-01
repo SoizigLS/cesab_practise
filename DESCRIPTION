@@ -12,6 +12,9 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
     here,
-    utils
+    utils,
+    paletteer
 Depends: 
-    ggplot2
+    ggplot2,
+    ggthemes,
+    tidyverse
