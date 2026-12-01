@@ -1,6 +1,6 @@
 # Contenu du fichier README
 ## Descriptionl
-Ce projet traite des exos qu'on voit durant la formation
+Ce projet correspond aux exos qu'on voit durant la formation
 Simple **research compendium** 
 
 ## Content
