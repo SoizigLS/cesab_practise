@@ -13,7 +13,8 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     here,
     utils,
-    paletteer
+    paletteer,
+    usethis
 Depends: 
     ggplot2,
     ggthemes,

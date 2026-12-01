@@ -1,0 +1,37 @@
+---
+title: "exercice formation cesab"
+author: "Soizig Le Stradic"
+format: html
+editor: visual
+---
+
+## Creation d'un doc quarto
+
+### on fait un tableau
+
+```{r}
+#| label: tbl-count 
+#| tbl-cap: "Number of ecoregion per Ursid species"
+
+knitr::kable(nb_ecoregion2)
+```
+
+
+## on fait un figure
+
+``` r
+#| label: fig-ursid 
+#| fig-cap: "Number of ecoregion per species"
+plot(fig_ursid)
+
+```
+
+
+
+::: {#fig-count_ursid}
+![](figure/count_ursid.png)
+
+Number of ecoregion per Ursid species
+:::
+
+See @fig-count_ursid for an illustration.

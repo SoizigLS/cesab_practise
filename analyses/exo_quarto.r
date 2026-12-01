@@ -24,7 +24,7 @@ nb_ecoregion1<-tab_all |>
   dplyr::summarise(nombre_ecoreg = dplyr::n_distinct(ecoregion))
 )
 
-(fig_test<-ggplot(nb_ecoregion2, aes(x=sci_name, y=nombre_ecoreg)) + 
+(count_ursid<-ggplot(nb_ecoregion2, aes(x=sci_name, y=nombre_ecoreg)) + 
   geom_col(aes(color=sci_name, fill=sci_name))+
   scale_colour_solarized('blue')+
   scale_fill_solarized('blue')+
@@ -38,3 +38,6 @@ nb_ecoregion1<-tab_all |>
         axis.title.x =element_text(size=16),legend.position='none',
         strip.text = element_text(size = 16))
 )
+
+ggsave(count_ursid, filename=here::here("figure/count_ursid.png"),
+       height=15, width=18)
