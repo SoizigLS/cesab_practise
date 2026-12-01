@@ -12,6 +12,8 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
     here,
-    utils
+    utils,
+    glmmTMB,
+    cowplot
 Depends: 
     ggplot2
