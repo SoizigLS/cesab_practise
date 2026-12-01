@@ -16,13 +16,13 @@ tab_all<-Ursids |>
 nb_ecoregion1<-tab_all |> 
   dplyr::group_by(species_id, sci_name, ecoregion) |> 
   dplyr::group_by(species_id,sci_name) |> 
-  dplyr::summarise(nombre = length(sci_name)) # mais je pense que je tiens pas compte des valeurs uniques
+  dplyr::summarise(nombre = length(sci_name))# mais je pense que je tiens pas compte des valeurs uniques
 
-(nb_ecoregion2<-tab_all |> 
+nb_ecoregion2<-tab_all |> 
   dplyr::group_by(species_id, sci_name, ecoregion) |> 
   dplyr::group_by(species_id,sci_name) |> 
   dplyr::summarise(nombre_ecoreg = dplyr::n_distinct(ecoregion))
-)
+
 
 (count_ursid<-ggplot(nb_ecoregion2, aes(x=sci_name, y=nombre_ecoreg)) + 
   geom_col(aes(color=sci_name, fill=sci_name))+
