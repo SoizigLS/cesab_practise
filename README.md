@@ -16,6 +16,8 @@ This project is structured as follow:
 
 ## Installation
 
+blabla
+
 ## usage
 
 ## Licence
