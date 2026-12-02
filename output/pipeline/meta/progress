@@ -1,0 +1,14 @@
+name|type|parent|branches|progress
+raw_data_ecoregion|stem|raw_data_ecoregion|0|skipped
+raw_data_species|stem|raw_data_species|0|skipped
+raw_data_mammals|stem|raw_data_mammals|0|skipped
+data_ecoregion|stem|data_ecoregion|0|skipped
+data_species|stem|data_species|0|skipped
+data_mammals|stem|data_mammals|0|skipped
+ursids|stem|ursids|0|skipped
+join1|stem|join1|0|skipped
+tab_all|stem|tab_all|0|skipped
+nb_ecoregion|stem|nb_ecoregion|0|skipped
+barplot_ursid|stem|barplot_ursid|0|skipped
+target_test|stem|target_test|0|dispatched
+target_test|stem|target_test|0|completed

@@ -1,6 +1,4 @@
-## Load function ----
-pak::local_install_deps()
-devtools::load_all()
+
 
 
 ecoregion<-readr::read_csv(here::here ("data/wildfinder/wildfinder-ecoregions_list.csv"))
@@ -23,6 +21,10 @@ nb_ecoregion2<-tab_all |>
   dplyr::group_by(species_id,sci_name) |> 
   dplyr::summarise(nombre_ecoreg = dplyr::n_distinct(ecoregion))
 
+
+nb_ecoregion2<-count_ecoregion(tab_all)
+
+count_ursid<-plot_ursid(nb_ecoregion2, sci_name, nombre_ecoreg, sci_name, sci_name)
 
 (count_ursid<-ggplot(nb_ecoregion2, aes(x=sci_name, y=nombre_ecoreg)) + 
   geom_col(aes(color=sci_name, fill=sci_name))+

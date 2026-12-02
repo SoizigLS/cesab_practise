@@ -1,0 +1,28 @@
+---
+title: "Quarto targets example"
+format: html
+---
+
+```{r}
+#| echo: false
+
+targets::tar_config_set(
+  store  = "output/pipeline/",
+  script = "analyses/pipeline.R"
+)
+
+```
+
+plot of the Ursid
+
+```{r}
+#| echo: false
+#| fig-align: center
+
+# Récupérer le chemin de l'image
+image_path <- targets::tar_read(barplot_ursid)
+
+# Afficher l'image dans Quarto
+knitr::include_graphics(image_path)
+
+```

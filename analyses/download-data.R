@@ -7,9 +7,7 @@
 # this project and can be found in R/dl_wildfinder_data.R.
 #
 
-## Load function ----
-pak::local_install_deps()
-devtools::load_all()
+
 
 ## Download WWF WildFinder database ----
 
