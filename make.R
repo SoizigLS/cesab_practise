@@ -18,9 +18,10 @@ targets::tar_config_set(
 )
 
 
-
 source("analyses/exo_quarto.r")
 
 quarto::quarto_render("index.qmd")
+
+quarto::quarto_render("target_test.qmd")
 
 quarto::quarto_render("target_test.qmd")
