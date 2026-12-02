@@ -1,0 +1,23 @@
+---
+title: "Quarto targets example"
+format: html
+---
+
+```{r}
+#| echo: false
+
+targets::tar_config_set(
+  store  = "output/pipeline/",
+  script = "analyses/pipeline.R"
+)
+
+```
+
+plot of the Ursid
+
+```{r}
+
+targets::tar_load(barplot_ursid)
+
+barplot_ursid
+```
